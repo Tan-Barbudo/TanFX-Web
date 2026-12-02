@@ -43,6 +43,9 @@ jobs:
       - name: Create Android project
         run: npx cap add android
 
+      - name: Apply TAN FX launcher icon
+        run: cp -R assets/android/res/. android/app/src/main/res/
+
       - name: Sync native project
         run: npx cap sync android
 

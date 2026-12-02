@@ -14,11 +14,11 @@ export default defineConfig(() => {
       VitePWA({
         registerType: 'autoUpdate',
         manifestFilename: 'manifest.json',
-        includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'manifest.json'],
+        includeAssets: ['favicon.png', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
         manifest: {
           id: basePath,
-          name: 'TAN FX - Performance Soundboard',
-          short_name: 'TAN FX',
+          name: 'TAN FX NUEVA - Consola de sonidos',
+          short_name: 'TAN FX NUEVA',
           description: 'Consola profesional de sonido para shows en vivo diseñada por Payaso Tan Barbudo para payasos, animadores, magos, iglesias y artistas en vivo.',
           theme_color: '#0d1117',
           background_color: '#0a0d14',
@@ -49,12 +49,6 @@ export default defineConfig(() => {
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
-            },
-            {
-              src: `${basePath}icon.svg`,
-              sizes: 'any',
-              type: 'image/svg+xml',
-              purpose: 'any',
             },
           ],
           shortcuts: [

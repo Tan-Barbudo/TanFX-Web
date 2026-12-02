@@ -32,11 +32,11 @@ export const WelcomeModal: React.FC<WelcomeModalProps> = ({ onClose }) => (
       </button>
 
       <div className="px-6 pb-6 pt-8 sm:px-8">
-        <div className="mx-auto mb-4 h-36 w-36 overflow-hidden rounded-2xl border border-cyan-400/50 bg-black shadow-[0_0_28px_rgba(6,182,212,0.2)] sm:h-40 sm:w-40">
+        <div className="mx-auto mb-4 h-36 w-36 overflow-hidden rounded-2xl border border-cyan-400/50 bg-[#07132d] shadow-[0_0_28px_rgba(6,182,212,0.2)] sm:h-40 sm:w-40">
           <img
-            src={`${import.meta.env.BASE_URL}tan-fx-mascot.jpg`}
+            src={`${import.meta.env.BASE_URL}pwa-512x512.png`}
             alt="Payaso Tan Barbudo con auriculares frente a una consola de sonido"
-            className="h-full w-full object-contain"
+            className="h-full w-full object-cover"
           />
         </div>
         <p className="mb-1 text-[11px] font-bold uppercase tracking-[0.22em] text-cyan-300">Bienvenido a</p>
