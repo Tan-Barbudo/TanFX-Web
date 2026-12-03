@@ -44,7 +44,9 @@ jobs:
         run: npx cap add android
 
       - name: Apply TAN FX launcher icon
-        run: cp -R assets/android/res/. android/app/src/main/res/
+        run: |
+          find android/app/src/main/res -path '*/mipmap-*' -type f -name 'ic_launcher*.png' -delete
+          cp -R assets/android/res/. android/app/src/main/res/
 
       - name: Sync native project
         run: npx cap sync android
